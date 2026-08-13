@@ -1,0 +1,5 @@
+Q1. After extracting and cleaning the records, how many records are available for analysis?
+Q2. How many readings were recorded in each campus zone?
+Q3. What is the average pollution reading?
+Q4. Which zone has the highest average pollution reading?
+Q5. Create a chart showing the average pollution level of each zone. Which zone has the highest value?
